@@ -1,0 +1,14 @@
+# Fichiers générés par Python
+__pycache__/
+*.pyc
+
+# Données créées en lançant les cours et les projets
+donnees/
+*.tmp
+
+# Environnements virtuels
+.venv/
+venv/
+
+# Réglages de l'éditeur
+.vscode/
